@@ -2,6 +2,8 @@
 
 **Aino** is a personalized AI companion that combines computer vision, hybrid speech processing, and hardware-level interaction. Designed and developed by **Rounak Kumar**, a Computer Science student at **KIIT University**, this project focuses on creating a responsive and "alive" robot assistant.
 
+> **Version note:** This is **EmoBot v1** (desktop multiprocessing pipeline with local vision/STT/TTS + ESP32 control). For the newer **v2 cloud + standalone ESP32 architecture** (Oracle Cloud FastAPI/WebSocket, Edge TTS PCM streaming, and Bluetooth A2DP speaker output), see [`rounakrkr/EmoBot`](https://github.com/rounakrkr/EmoBot).
+
 ---
 
 ## 🌟 Key Features
@@ -46,7 +48,7 @@ Located in `HardwareControlFiles/`:
 
 1.  **Clone the Repo:**
     ```bash
-    git clone [https://github.com/rounakrkr/Aino-Brain-Lab.git](https://github.com/rounakrkr/Aino-Brain-Lab.git)
+    git clone https://github.com/rounakrkr/Aino-Brain-Lab.git
     ```
 
 2.  **Environment Variables:**
